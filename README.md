@@ -78,8 +78,6 @@ mental-health-system/
 └── frontend/   # Next.js app (student, counsellor & admin dashboards)
 ```
 
-## Notes
+---
 
-- **Chatbot:** Add a valid key from [Google AI Studio](https://aistudio.google.com/app/apikey). If `gemini-1.5-flash` is deprecated for your key, switch it to `gemini-2.5-flash` in `frontend/components/Chatbot.tsx`.
-- **Phone OTP (Twilio):** In Supabase Auth → Phone, use an E.164 phone number or a Messaging Service SID (`MG...`), not an API Key SID (`SK...`).
-- **Counselor Profiles (RLS):** Add `INSERT`/`SELECT` policies for authenticated users on `public.counselors` in Supabase if you want new counselor profiles saved to the database.
+*Because every mind deserves a little kindness and calm.* 💚
