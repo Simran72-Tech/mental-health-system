@@ -1,0 +1,10 @@
+points,badges,streak,last_completion_date,user_id
+80,social_call_completed|deep_breathing_completed|meditation_completed|light_exercise_completed|study_break_completed,1,2025-09-19,mayankasnigad@gmail.com
+10,social_call_completed,1,2025-09-19,mayankasnigad@gamil.com
+20,light_exercise_completed|deep_breathing_completed,0,2025-09-20,mayankasnigad@gmial.com
+130,social_call_completed|deep_breathing_completed|meditation_completed|light_exercise_completed|study_break_completed,1,2025-09-25,mayank
+180,social_call_completed|deep_breathing_completed|meditation_completed|light_exercise_completed|study_break_completed,1,2025-09-24,yatharth
+20,study_break_completed|social_call_completed,1,2025-09-03,yathart
+10,journaling_completed,1,2025-09-20,user1
+30,light_exercise_completed|study_break_completed|social_call_completed,1,2025-09-20,string
+200,meditation_completed|journaling_completed,1,2026-12-19,demo_user
